@@ -1,0 +1,13 @@
+[project]
+name = "vision-encoder-toy"
+version = "0.1.0"
+description = "A simple VAE implementation for MNIST dataset"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "matplotlib>=3.10.8",
+    "pre-commit>=4.5.1",
+    "ruff>=0.14.9",
+    "scikit-learn>=1.8.0",
+    "torchvision>=0.24.1",
+]
