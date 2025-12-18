@@ -74,7 +74,7 @@ def visualize_latent_space(model, test_loader, device):
 
 def main():
     batch_size = 128
-    epochs = 10
+    epochs = 20
     seed = 1
     torch.manual_seed(seed)
 
